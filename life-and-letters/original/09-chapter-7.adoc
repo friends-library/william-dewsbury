@@ -38,7 +38,7 @@ and many friends appeared in much boldness for the truth; Justice Crutt and Jame
 who are great in the outward; their dwellings are in Bickering Park, Bedfordshire;
 and one Edward Hackney, an attorney at Kettering in Northamptonshire.
 
-There had not been above three meeting with me;
+There had not been above three meetings with me;
 yet the enmity of John Parker and those with him, required bondsmen to be bound for me:
 for they said I had written strange papers to the lord Protector,
 and if I would not find men to be bound for me, I should go to prison again.
@@ -59,7 +59,7 @@ to their shame and contempt; but to the glory of his name, who alone is worthy,
 God over all, blessed forever!
 
 [.signed-section-signature]
-William Dewbury
+William Dewsbury
 
 --
 
@@ -213,7 +213,7 @@ but in the evening, when the court was ready to break up,
 the jailer asked the judge what he should do with those Yorkshiremen?]
 
 [.discourse-part]
-__Judge:__--Bring them before the court.
+__Judge.__--Bring them before the court.
 
 [.offset]
 +++[+++Which was done.
@@ -424,7 +424,7 @@ Wilt thou enter into bond for thy appearance at the next assizes?
 
 [.discourse-part]
 __Joseph Storr.__--Where are those who have given evidence against me,
-that I may answer to the particulars of those things charged against me.
+that I may answer to the particulars of those things charged against me?
 
 [.discourse-part]
 __Judge Hale.__--If thou wilt give bail for thy appearance at the assizes,
@@ -435,7 +435,7 @@ __Joseph Storr.__--We are bound by a stronger tie than any outward bond.
 
 [.discourse-part]
 __Judge Hale.__--What sayest thou, Williamson?
-Wilt thou enter into bond for thy appearance at the next assizes.
+Wilt thou enter into bond for thy appearance at the next assizes?
 
 [.discourse-part]
 __Henry Williamson.__--I am not of any ill behaviour;
@@ -488,7 +488,7 @@ that considerable fears of a political nature were
 entertained respecting Friends at this time;
 if the reader is informed, that while these matters were transacting in Northampton,
 George Fox was no less a cause of apprehension in Leicestershire.
-For he was about to hold a meeting at Whetstone, near Leicester, Colonel Hacker,
+For, as he was about to hold a meeting at Whetstone, near Leicester, Colonel Hacker,
 who afterwards suffered at Tyburn, as one of the judges of King Charles,
 sent a company of horse to seize him,
 on suspicion of his being engaged in a plot then in agitation against Cromwell.
